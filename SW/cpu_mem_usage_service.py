@@ -27,7 +27,7 @@ def main():
 	config.read('config.ini')
 
 	# Get the path from the [settings] section, with a fallback
-	conf_unique_id = config.get('settings', 'unique_id', fallback=0)
+	conf_unique_id = config.get('settings', 'unique_id', fallback="0x00")
 	conf_unique_id = int(conf_unique_id, 16)
 	conf_contrast = config.getint('settings', 'contrast', fallback=45)
 	conf_brightness_r = config.getint('settings', 'brightness_r', fallback=127)
